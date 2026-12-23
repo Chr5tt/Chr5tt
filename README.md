@@ -1,1 +1,1 @@
-<img alt="Christian Lombu" src="assets/glitch.svg" width="100%">
+<img alt="Animasi napas dan hujan kode" src="assets/napas-kode.svg" width="100%">
