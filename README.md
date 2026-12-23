@@ -1,16 +1,13 @@
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/siang.svg">
-  <img alt="Kamar belajar Christian Lombu" src="assets/malam.svg" width="100%">
-</picture>
+<img alt="Christian Lombu" src="assets/cyber.svg" width="100%">
 
-### Yang ada di meja saya
+### Proyek saya
 
 | Proyek | Isinya |
 |---|---|
 | 💡 [Lamp-Login](https://github.com/Chr5tt/Lamp-Login) | Halaman login: tarik tali lampu, ruangan menyala, formulir muncul |
 | 🔥 [Lofi-Campfire](https://github.com/Chr5tt/Lofi-Campfire) | Studio belajar dengan api unggun, mixer suasana, dan pemutar musik |
 | 🛒 [HPP_Store](https://github.com/Chr5tt/HPP_Store) | Proyek SeptaByte |
-| 📚 [perpustakaan-uib](https://github.com/Chr5tt/perpustakaan-uib) | Proyek PHP bertema perpustakaan UIB |
+| 📚 [perpustakaan-uib](https://github.com/Chr5tt/perpustakaan-uib) | Proyek PHP bertema perpustakaan |
 | 📱 [UTS Pemrograman Mobile](https://github.com/Chr5tt/2532076_ChristianLombu_UTS) | InfoCard dan pencarian mahasiswa dengan React Native Expo |
 
 ### Alat yang saya pakai
